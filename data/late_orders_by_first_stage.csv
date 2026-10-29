@@ -1,0 +1,6 @@
+first_delayed_stage,late_orders,hypotheses
+Procurement / receiving,55,H1;H2
+Production,65,H3;H4
+Warehouse and dispatch,25,H5;H6
+Transportation,10,H7;H8
+Unknown,5,H9
