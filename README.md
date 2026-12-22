@@ -1,5 +1,7 @@
 # Why Did On-Time Delivery Fall? A MECE Metric Tree and Issue Tree for a Manufacturing Supply Chain
 
+![Animated illustration: On-time delivery falls, issue tree, priorities](https://raw.githubusercontent.com/Haven-Pham/Haven-Pham/main/assets/scenes/otd-decline-issue-tree.svg)
+
 [![Tree validation](https://github.com/Haven-Pham/otd-decline-issue-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/Haven-Pham/otd-decline-issue-tree/actions/workflows/ci.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
